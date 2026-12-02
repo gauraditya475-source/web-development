@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+section {
+    max-width: 650px;
+    background: #fff;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    background-color: #00008B;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 0;
+}
+
+/* Form ke main labels ko fix width aur inline-block dena taaki alignment theek rahe */
+form > label {
+    display: inline-block;
+    width: 140px;
+    font-weight: bold;
+    vertical-align: top;
+}
+
+/* Inputs, selects aur textarea ki styling */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form select,
+form textarea {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Radio aur checkbox ke saath wale labels ke liye */
+.inline-label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* Dusri line ke inputs ko align karne ke liye spacing */
+.space-fix {
+    display: inline-block;
+    width: 144px;
+}
+
+/* Buttons ki styling */
+.btn-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #00008B;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-right: 10px;
+}
